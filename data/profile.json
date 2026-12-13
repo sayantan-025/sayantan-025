@@ -44,7 +44,7 @@
   ],
   "contributions": {
     "months": {
-      "2025-12": 51,
+      "2025-12": 49,
       "2026-01": 8,
       "2026-02": 10,
       "2026-03": 0,
@@ -59,39 +59,11 @@
       "2026-12": 43
     },
     "total": 660,
-    "active_days": 133,
+    "active_days": 132,
     "busiest_day": "2026-07-06",
     "busiest_count": 31,
     "longest_streak": 28,
     "days": [
-      {
-        "date": "2025-12-07",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-08",
-        "contributionCount": 2
-      },
-      {
-        "date": "2025-12-09",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-10",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-11",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-12",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-13",
-        "contributionCount": 0
-      },
       {
         "date": "2025-12-14",
         "contributionCount": 9
@@ -1546,6 +1518,10 @@
       },
       {
         "date": "2026-12-12",
+        "contributionCount": 0
+      },
+      {
+        "date": "2026-12-13",
         "contributionCount": 0
       }
     ]
