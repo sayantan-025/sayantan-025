@@ -58,7 +58,7 @@
       "2026-11": 39,
       "2026-12": 46
     },
-    "total": 644,
+    "total": 635,
     "active_days": 126,
     "busiest_day": "2026-07-06",
     "busiest_count": 31,
@@ -1522,6 +1522,10 @@
       },
       {
         "date": "2026-12-27",
+        "contributionCount": 0
+      },
+      {
+        "date": "2026-12-28",
         "contributionCount": 0
       }
     ]
