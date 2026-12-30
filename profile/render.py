@@ -108,10 +108,6 @@ PROFILE: dict[str, Any] = {
     "linkedin_url": "https://www.linkedin.com/in/sayantanberadev/",
     "leetcode_user": "sayantan_025",
     "leetcode_url": "https://leetcode.com/u/sayantan_025/",
-    # Configure these handles & counts when ready (currently clearly labelled sample data)
-    "codechef_url": "https://www.codechef.com/",
-    "gfg_url": "https://www.geeksforgeeks.org/",
-    "hackerrank_url": "https://www.hackerrank.com/",
     "chat": [
         ("q", "Hey! Who are you?"),
         ("a", "I'm Sayantan — a full-stack dev from Kolkata crafting fast, tactile web apps."),
@@ -170,54 +166,58 @@ PROFILE: dict[str, Any] = {
             "name": "LeetCode",
             "color": TANGERINE,
             "handle": "@sayantan_025",
-            "count": 136,
+            "value": "136",
+            "unit": "solved",
             "sub": "E 95 · M 40 · H 1",
             "progress": 0.45,
-            "sample": True,  # flipped to False when fetched live
+            "badge": "LIVE",
             "url": "https://leetcode.com/u/sayantan_025/",
         },
         {
-            "id": "codechef",
-            "name": "CodeChef",
+            "id": "streak",
+            "name": "Max Streak",
             "color": BLUSH,
-            "handle": "sample · add handle",
-            "count": 84,
-            "sub": "Sample · edit render.py",
-            "progress": 0.28,
-            "sample": True,
-            "url": "https://www.codechef.com/",
+            "handle": "LeetCode calendar",
+            "value": "125",
+            "unit": "days",
+            "sub": "222 active days in 2026",
+            "progress": 0.62,
+            "badge": "LIVE",
+            "url": "https://leetcode.com/u/sayantan_025/",
         },
         {
-            "id": "geeksforgeeks",
-            "name": "GeeksforGeeks",
+            "id": "beats",
+            "name": "Easy Beats",
             "color": SAGE,
-            "handle": "sample · add handle",
-            "count": 120,
-            "sub": "Sample · edit render.py",
-            "progress": 0.40,
-            "sample": True,
-            "url": "https://www.geeksforgeeks.org/",
+            "handle": "Percentile vs peers",
+            "value": "89.0%",
+            "unit": "beats",
+            "sub": "Medium 69.7% · 554 AC",
+            "progress": 0.89,
+            "badge": "LIVE",
+            "url": "https://leetcode.com/u/sayantan_025/",
         },
         {
-            "id": "hackerrank",
-            "name": "HackerRank",
+            "id": "badges",
+            "name": "2026 Badges",
             "color": BUTTER,
-            "handle": "sample · add handle",
-            "count": 65,
-            "sub": "Sample · edit render.py",
-            "progress": 0.33,
-            "sample": True,
-            "url": "https://www.hackerrank.com/",
+            "handle": "LeetCode milestones",
+            "value": "3",
+            "unit": "earned",
+            "sub": "50 · 100 · 200 Days",
+            "progress": 0.75,
+            "badge": "LIVE",
+            "url": "https://leetcode.com/u/sayantan_025/",
         },
     ],
     "buttons": [
         {"label": "Email", "icon": "gmail", "accent": BLUSH, "url": "mailto:sayantanbera25@gmail.com"},
         {"label": "LinkedIn", "icon": "linkedin", "accent": BUTTER, "url": "https://www.linkedin.com/in/sayantanberadev/"},
         {"label": "Portfolio", "icon": "vercel", "accent": TANGERINE, "url": "https://www.sayantanbera.com/"},
+        {"label": "GitHub", "icon": "github", "accent": SAGE, "url": "https://github.com/sayantan-025"},
         {"label": "LeetCode", "icon": "leetcode", "accent": TANGERINE, "url": "https://leetcode.com/u/sayantan_025/"},
-        {"label": "CodeChef", "icon": "codechef", "accent": BLUSH, "url": "https://www.codechef.com/"},
-        {"label": "GFG", "icon": "geeksforgeeks", "accent": SAGE, "url": "https://www.geeksforgeeks.org/"},
-        {"label": "HackerRank", "icon": "hackerrank", "accent": SAGE, "url": "https://www.hackerrank.com/"},
+        {"label": "X", "icon": "x", "accent": BLUSH, "url": "https://x.com/sayanta54584306"},
+        {"label": "ZenBlocks", "icon": "shadcnui", "accent": BUTTER, "url": "https://zenblocks-three.vercel.app/"},
     ],
 }
 
@@ -808,7 +808,10 @@ def fetch_leetcode_live(username: str) -> dict[str, Any] | None:
     payload = json.dumps({
         "query": """query($username: String!) {
           matchedUser(username: $username) {
-            submitStats { acSubmissionNum { difficulty count } }
+            badges { displayName }
+            userCalendar { streak totalActiveDays }
+            submitStats { acSubmissionNum { difficulty count submissions } }
+            problemsSolvedBeatsStats { difficulty percentage }
           }
         }""",
         "variables": {"username": username},
@@ -824,12 +827,23 @@ def fetch_leetcode_live(username: str) -> dict[str, Any] | None:
     mu = d.get("data", {}).get("matchedUser")
     if not mu:
         return None
-    counts = {item["difficulty"]: item["count"] for item in mu["submitStats"]["acSubmissionNum"]}
+    sub_list = mu.get("submitStats", {}).get("acSubmissionNum", [])
+    counts = {item["difficulty"]: item["count"] for item in sub_list}
+    subs_all = next((item.get("submissions", 0) for item in sub_list if item["difficulty"] == "All"), 0)
+    beats = {item["difficulty"]: item.get("percentage") for item in mu.get("problemsSolvedBeatsStats", [])}
+    cal = mu.get("userCalendar") or {}
+    badges = [b.get("displayName", "") for b in (mu.get("badges") or []) if b.get("displayName")]
     return {
         "total": counts.get("All", 0),
         "easy": counts.get("Easy", 0),
         "medium": counts.get("Medium", 0),
         "hard": counts.get("Hard", 0),
+        "subs_all": subs_all,
+        "streak": int(cal.get("streak", 0)),
+        "active_days": int(cal.get("totalActiveDays", 0)),
+        "easy_beats": beats.get("Easy"),
+        "med_beats": beats.get("Medium"),
+        "badges": badges,
     }
 
 
@@ -908,14 +922,41 @@ def gather_data() -> dict[str, Any]:
     data["achievements"] = fetch_achievements(username)
     data["avatar_uri"], data["avatar_tiles"] = load_avatar(data["avatar_url"])
 
-    # CP platforms
+    # Problem solving cards (all live from LeetCode)
     cp_list = [dict(x) for x in PROFILE["cp_defaults"]]
     lc = fetch_leetcode_live(PROFILE["leetcode_user"])
     if lc and lc["total"] > 0:
-        cp_list[0]["count"] = lc["total"]
+        cp_list[0]["value"] = str(lc["total"])
         cp_list[0]["sub"] = f"E {lc['easy']} · M {lc['medium']} · H {lc['hard']}"
         cp_list[0]["progress"] = min(0.98, lc["total"] / 300.0)
-        cp_list[0]["sample"] = False
+        cp_list[0]["badge"] = "LIVE"
+
+        cp_list[1]["value"] = str(lc["streak"])
+        cp_list[1]["sub"] = f"{lc['active_days']} active days in 2026"
+        cp_list[1]["progress"] = min(0.98, lc["streak"] / 200.0)
+        cp_list[1]["badge"] = "LIVE"
+
+        eb = lc["easy_beats"]
+        mb = lc["med_beats"]
+        if eb is not None:
+            cp_list[2]["value"] = f"{eb:.1f}%"
+            cp_list[2]["progress"] = min(0.98, eb / 100.0)
+        mb_str = f"Medium {mb:.1f}%" if mb is not None else "Medium —"
+        cp_list[2]["sub"] = f"{mb_str} · {lc['subs_all']} AC"
+        cp_list[2]["badge"] = "LIVE"
+
+        nb = len(lc["badges"])
+        cp_list[3]["value"] = str(nb)
+        cp_list[3]["sub"] = (
+            "50 · 100 · 200 Days"
+            if nb == 3 and any("200" in b for b in lc["badges"])
+            else " · ".join(b.replace(" Badge 2026", "") for b in lc["badges"][:3]) or "Earned milestones"
+        )
+        cp_list[3]["progress"] = min(0.98, nb / 4.0)
+        cp_list[3]["badge"] = "LIVE"
+    else:
+        for item in cp_list:
+            item["badge"] = "CACHED"
     data["cp"] = cp_list
     return data
 
@@ -2660,6 +2701,33 @@ def render_achievements(data: dict[str, Any]) -> str:
 # ---------------------------------------------------------------------------
 # Card 11: Competitive Programming — 4 Solid-Colour Cards (1280 x 226)
 # ---------------------------------------------------------------------------
+def _cp_watermark(pid: str, x: float, y: float, cw: float, ch: float) -> str:
+    if pid == "leetcode":
+        return icon_svg("leetcode", x + cw - 114, y + ch - 112, 128, fill="#0F1012", opacity=0.12)
+    wx, wy = x + cw - 108, y + ch - 110
+    if pid == "streak":
+        return (
+            f'<g transform="translate({wx:.1f},{wy:.1f}) scale(4.8)" opacity="0.13">'
+            f'<path d="M12 2c2 5 7 7 7 13a7 7 0 1 1-14 0c0-3 1.5-5.5 3.5-7 0 2.5 1.8 3.8 2.2 3.8C10.7 8 11 4.8 12 2z" fill="#0F1012"/>'
+            f'</g>'
+        )
+    if pid == "beats":
+        return (
+            f'<g transform="translate({wx:.1f},{wy+6:.1f}) scale(4.4)" opacity="0.12">'
+            f'<rect x="2" y="13" width="4" height="9" rx="1" fill="#0F1012"/>'
+            f'<rect x="9" y="8" width="4" height="14" rx="1" fill="#0F1012"/>'
+            f'<rect x="16" y="3" width="4" height="19" rx="1" fill="#0F1012"/>'
+            f'</g>'
+        )
+    # badges hexagon star watermark
+    return (
+        f'<g transform="translate({wx+4:.1f},{wy+2:.1f}) scale(4.6)" opacity="0.12">'
+        f'<polygon points="12,1 22,6.5 22,17.5 12,23 2,17.5 2,6.5" fill="#0F1012"/>'
+        f'<path d="M12 6l1.7 3.8 4.1.4-3.1 2.7.9 4-3.6-2.1-3.6 2.1.9-4-3.1-2.7 4.1-.4z" fill="{BUTTER}"/>'
+        f'</g>'
+    )
+
+
 def render_cp(data: dict[str, Any]) -> str:
     W, H = 1280, 226
     cp_list = data["cp"]
@@ -2693,42 +2761,43 @@ def render_cp(data: dict[str, Any]) -> str:
             f'.cpf{i}{{animation:cpFloat 4.2s ease-in-out infinite {i*0.35:.2f}s;}}'
             f'.cps{i}{{animation:shinePass 5.8s ease-in-out infinite {i*0.5:.2f}s;}}'
         )
-        badge_txt = "LIVE" if not p["sample"] else "SAMPLE"
+        badge_txt = p.get("badge", "LIVE")
         bw = FM.width(badge_txt, "FragmentMono", 400, 9.5, 0.8) + 14
-        val_txt = f"{p['count']}" if not p["sample"] else f"{p['count']}*"
+        val_txt = str(p["value"])
+        unit_txt = str(p["unit"])
         bar_w = (cw - 44) * max(0.08, min(1.0, p["progress"]))
 
         cards.append(f"""
-        <g class="cpf{i}">
-          <rect x="{x:.1f}" y="{sy:.1f}" width="{cw:.1f}" height="{ch:.1f}" rx="16" fill="{col}"/>
-          <g clip-path="url(#{cid})">
-            <!-- Big faded watermark logo -->
-            {icon_svg(p['id'], x + cw - 114, sy + ch - 110, 126, fill="#0F1012", opacity=(0.075 if p['id']=="hackerrank" else 0.11))}
-            <!-- Shine sweep -->
-            <rect class="cps{i} rm-hide" x="{x-90:.1f}" y="{sy-20:.1f}" width="76" height="{ch+40:.1f}" fill="url(#shineBand)" transform="skewX(-18)"/>
+        <a href="{esc(p['url'])}" target="_blank">
+          <g class="cpf{i}">
+            <rect x="{x:.1f}" y="{sy:.1f}" width="{cw:.1f}" height="{ch:.1f}" rx="16" fill="{col}"/>
+            <g clip-path="url(#{cid})">
+              {_cp_watermark(p['id'], x, sy, cw, ch)}
+              <rect class="cps{i} rm-hide" x="{x-90:.1f}" y="{sy-20:.1f}" width="76" height="{ch+40:.1f}" fill="url(#shineBand)" transform="skewX(-18)"/>
+            </g>
+
+            <!-- Top label + status pill -->
+            <text x="{x+22:.1f}" y="{sy+34:.1f}" font-family="Bricolage" font-weight="800" font-size="20" fill="#0F1012">{esc(p['name'])}</text>
+            <rect x="{x+cw-20-bw:.1f}" y="{sy+18:.1f}" width="{bw:.1f}" height="20" rx="10" fill="#0F1012" fill-opacity="0.16"/>
+            <text x="{x+cw-20-bw/2:.1f}" y="{sy+31.5:.1f}" text-anchor="middle" font-family="FragmentMono" font-size="9.5" letter-spacing="0.8" fill="#0F1012">{esc(badge_txt)}</text>
+
+            <!-- Handle / subtitle -->
+            <text x="{x+22:.1f}" y="{sy+54:.1f}" font-family="FragmentMono" font-size="11" fill="#0F1012" opacity="0.68">{esc(p['handle'])}</text>
+
+            <!-- Big live value + unit -->
+            <text x="{x+22:.1f}" y="{sy+110:.1f}" font-family="Bricolage" font-weight="800" font-size="44" fill="#0F1012">{esc(val_txt)}</text>
+            <text x="{x+22 + FM.width(val_txt,'Bricolage',800,44) + 8:.1f}" y="{sy+107:.1f}" font-family="FragmentMono" font-size="11.5" fill="#0F1012" opacity="0.72">{esc(unit_txt)}</text>
+
+            <!-- Subtext & progress bar -->
+            <text x="{x+22:.1f}" y="{sy+132:.1f}" font-family="FragmentMono" font-size="10.5" fill="#0F1012" opacity="0.78">{esc(p['sub'])}</text>
+            <rect x="{x+22:.1f}" y="{sy+144:.1f}" width="{cw-44:.1f}" height="6" rx="3" fill="#0F1012" fill-opacity="0.18"/>
+            <rect x="{x+22:.1f}" y="{sy+144:.1f}" width="{bar_w:.1f}" height="6" rx="3" fill="#0F1012"/>
           </g>
-
-          <!-- Top label + status pill -->
-          <text x="{x+22:.1f}" y="{sy+34:.1f}" font-family="Bricolage" font-weight="800" font-size="20" fill="#0F1012">{esc(p['name'])}</text>
-          <rect x="{x+cw-20-bw:.1f}" y="{sy+18:.1f}" width="{bw:.1f}" height="20" rx="10" fill="#0F1012" fill-opacity="0.16"/>
-          <text x="{x+cw-20-bw/2:.1f}" y="{sy+31.5:.1f}" text-anchor="middle" font-family="FragmentMono" font-size="9.5" letter-spacing="0.8" fill="#0F1012">{badge_txt}</text>
-
-          <!-- Handle -->
-          <text x="{x+22:.1f}" y="{sy+54:.1f}" font-family="FragmentMono" font-size="11" fill="#0F1012" opacity="0.68">{esc(p['handle'])}</text>
-
-          <!-- Big count -->
-          <text x="{x+22:.1f}" y="{sy+110:.1f}" font-family="Bricolage" font-weight="800" font-size="44" fill="#0F1012">{esc(val_txt)}</text>
-          <text x="{x+22 + FM.width(val_txt,'Bricolage',800,44) + 8:.1f}" y="{sy+107:.1f}" font-family="FragmentMono" font-size="11.5" fill="#0F1012" opacity="0.72">solved</text>
-
-          <!-- Subtext & progress bar -->
-          <text x="{x+22:.1f}" y="{sy+132:.1f}" font-family="FragmentMono" font-size="10.5" fill="#0F1012" opacity="0.78">{esc(p['sub'])}</text>
-          <rect x="{x+22:.1f}" y="{sy+144:.1f}" width="{cw-44:.1f}" height="6" rx="3" fill="#0F1012" fill-opacity="0.18"/>
-          <rect x="{x+22:.1f}" y="{sy+144:.1f}" width="{bar_w:.1f}" height="6" rx="3" fill="#0F1012"/>
-        </g>
+        </a>
         """)
 
     body = f"""
-    <text x="26" y="30" font-family="FragmentMono" font-size="11.5" letter-spacing="1.5" fill="{MUTED}">COMPETITIVE PROGRAMMING <tspan fill="{TANGERINE}">· *sample counts editable in profile/render.py</tspan></text>
+    <text x="26" y="30" font-family="FragmentMono" font-size="11.5" letter-spacing="1.5" fill="{MUTED}">PROBLEM SOLVING <tspan fill="{TANGERINE}">· live from leetcode.com/u/{esc(PROFILE['leetcode_user'])}</tspan></text>
     {''.join(cards)}
     """
     return build_svg(
@@ -2973,7 +3042,7 @@ def write_readme() -> None:
 
 <br/><br/>
 
-<img src="profile/cards/11-cp.svg" width="100%" alt="Competitive Programming" />
+<img src="profile/cards/11-cp.svg" width="100%" alt="Problem Solving — Live from LeetCode" />
 
 <br/><br/>
 

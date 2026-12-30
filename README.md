@@ -41,7 +41,7 @@
 
 <br/><br/>
 
-<img src="profile/cards/11-cp.svg" width="100%" alt="Competitive Programming" />
+<img src="profile/cards/11-cp.svg" width="100%" alt="Problem Solving — Live from LeetCode" />
 
 <br/><br/>
 
@@ -55,10 +55,10 @@
   <a href="mailto:sayantanbera25@gmail.com"><img src="profile/cards/13-btn-1.svg" width="13.4%" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/sayantanberadev/"><img src="profile/cards/13-btn-2.svg" width="13.4%" alt="LinkedIn" /></a>
   <a href="https://www.sayantanbera.com/"><img src="profile/cards/13-btn-3.svg" width="13.4%" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/sayantan_025/"><img src="profile/cards/13-btn-4.svg" width="13.4%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/"><img src="profile/cards/13-btn-5.svg" width="13.4%" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/"><img src="profile/cards/13-btn-6.svg" width="13.4%" alt="GFG" /></a>
-  <a href="https://www.hackerrank.com/"><img src="profile/cards/13-btn-7.svg" width="13.4%" alt="HackerRank" /></a>
+  <a href="https://github.com/sayantan-025"><img src="profile/cards/13-btn-4.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/sayantan_025/"><img src="profile/cards/13-btn-5.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://x.com/sayanta54584306"><img src="profile/cards/13-btn-6.svg" width="13.4%" alt="X" /></a>
+  <a href="https://zenblocks-three.vercel.app/"><img src="profile/cards/13-btn-7.svg" width="13.4%" alt="ZenBlocks" /></a>
 </p>
 
 <br/>
