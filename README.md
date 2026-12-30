@@ -1,67 +1,162 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sayantan Bera</h1>
+# 👋 Hey, I'm Sayantan Bera
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+\<h1 align="center">Full-Stack Developer | Building Digital Experiences\</h1>
 
-## 📌 About Me
-- 💡 Full Stack Web Developer | Building ZenBlocks UI Library | React • Next.js
+\<p align="center">
+&#x20; \<a href="[https://www.sayantanbera.com/](https://www.sayantanbera.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6366f1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-6366f1?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sayantan-025](https://github.com/sayantan-025)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:sayantanbera25\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sayantan-025"><img src="https://www.gitskins.com/api/section/stats?username=sayantan-025&theme=github-dark&mode=dark" alt="sayantan-025's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=sayantan-025&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sayantan-025's GitHub Streak" width="49%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" alt="Developer Banner" />
+\</p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sayantan-025&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sayantan-025&theme=github-dark&mode=dark" alt="Sayantan Bera's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sayantan-025&theme=github-dark&mode=dark" alt="sayantan-025's Activity Graph" />
-</p>
+## 🚀 About Me
 
-## 🛠️ Languages & Tools
+I'm **Sayantan Bera**, a passionate Full-Stack Developer who enjoys building modern, scalable, and user-friendly web applications.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+I specialize in developing responsive frontend experiences, robust backend APIs, and interactive interfaces with modern web technologies.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+- 💻 Full-Stack Web Developer
+- 🎨 Building [**ZenBlocks**](https://zenblocks-three.vercel.app/) — A modern UI component library.
+- 🤖 Created **Career Lens AI** — An AI-powered career guidance platform.
+- ⚡ Interested in UI engineering, animations, performance, and scalable applications.
+- 🌱 Continuously exploring modern web technologies and AI-powered solutions.
+- 🌐 Portfolio: [sayantanbera.com](https://www.sayantanbera.com/)
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## 💼 Featured Projects
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+### 1. ZenBlocks — Modern UI Component Library
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+A collection of 15+ reusable, interactive UI components featuring physics-based animations and modern design patterns.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+- Reusable and customizable components.
+- shadcn/ui CLI-based installation.
+- Smooth animations powered by GSAP and Framer Motion.
+- Modern React and Next.js architecture.
+- Responsive components with theme support.
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+**Tech Stack:** Next.js · TypeScript · React · Tailwind CSS · GSAP · Framer Motion · Three.js · Radix UI
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sayantan-025&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sayantan-025&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sayantan-025&theme=github-dark&mode=dark" />
-</picture>
+\<p>
+&#x20; \<a href="[https://zenblocks-three.vercel.app/](https://zenblocks-three.vercel.app/)">🌐 Live Demo\</a> ·
+&#x20; \<a href="[https://github.com/sayantan-025/zenblocks](https://github.com/sayantan-025/zenblocks)">💻 GitHub Repository\</a>
+\</p>
 
-<div align="center">
-  <!---->
-</div>
+### 2. Career Lens AI — AI-Powered Career Platform
 
-<p align="center"><sub>Sayantan Bera · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sayantan-025">GitSkins</a></sub></p>
+An AI-powered career guidance platform that helps job seekers analyze resumes, identify skill gaps, and prepare for targeted job opportunities.
 
-## Experience
+- 📄 AI-powered resume analysis.
+- 🎯 Job description matching and skill gap detection.
+- 📊 Resume compatibility and readiness scoring.
+- ✍️ ATS-friendly resume improvements.
+- 💡 Personalized career recommendations.
+- 🎤 Role-specific interview preparation questions.
 
-**Education**
+**Tech Stack:** React · Node.js · Express.js · MongoDB · Tailwind CSS · Puppeteer · Vite · Google Gemini API
 
-- Bachelor of Science in Computer Science — Panskura Banamali College, Kolkata (2018 – 2021)
+\<p>
+&#x20; \<a href="[https://carrer-lens-ai.onrender.com/](https://carrer-lens-ai.onrender.com/)">🌐 Live Demo\</a> ·
+&#x20; \<a href="[https://github.com/sayantan-025/carrer-lens-ai](https://github.com/sayantan-025/carrer-lens-ai)">💻 GitHub Repository\</a>
+\</p>
 
-**Projects**
+## 🛠️ Tech Stack & Tools
 
-- **Career Lens AI** — AI-Powered Career Guidance Platform
+### Programming & Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,cpp,php](https://skillicons.dev/icons?i=js,ts,python,java,cpp,php)" />
+\</p>
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite)" />
+\</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
+
+### Database & Storage
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite)" />
+\</p>
+
+### Animation & UI Engineering
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=threejs,figma](https://skillicons.dev/icons?i=threejs,figma)" />
+\</p>
+
+**Additional technologies:** GSAP, Framer Motion, Radix UI, Puppeteer, Mongoose.
+
+### Developer Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,webpack,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,webpack,docker)" /> \</p>
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sayantan-025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sayantan-025\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img width="49%" src="[https://streak-stats.demolab.com/?user=sayantan-025&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=sayantan-025\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayantan-025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sayantan-025\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+## 🏆 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=sayantan-025&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sayantan-025\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" />
+\</p>
+
+## 🎓 Education
+
+**Bachelor of Science in Computer Science**
+
+Panskura Banamali College, Kolkata
+
+2018 – 2021
+
+CGPA: 7.8/10
+
+## 📜 Certification
+
+**Full Stack Web Development**
+
+Newton School · September 2026
+
+- Completed with distinction.
+- JavaScript, React, Node.js, Express.js, MongoDB, REST APIs, and Responsive Web Design.
+
+## 💡 What I Do
+
+- **Full-Stack Development:** Building end-to-end web applications.
+- **UI Engineering:** Developing reusable, accessible, and interactive interfaces.
+- **Performance Optimization:** Creating fast and efficient web experiences.
+- **API Development:** Designing reliable backend services and REST APIs.
+- **AI Integration:** Building intelligent applications using modern AI APIs.
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on exciting projects, exploring new technologies, and connecting with fellow developers.
+
+\<p align="center">   \<a href="[https://www.sayantanbera.com/](https://www.sayantanbera.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sayantan-025](https://github.com/sayantan-025)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:sayantanbera25\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building things for the web, one component at a time."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Have a great day!
+\</p>
