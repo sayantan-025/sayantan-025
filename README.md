@@ -1,162 +1,68 @@
-# 👋 Hey, I'm Sayantan Bera
+<div align="center">
 
-\<h1 align="center">Full-Stack Developer | Building Digital Experiences\</h1>
+<img src="profile/cards/01-header.svg" width="100%" alt="Sayantan Bera — Header" />
 
-\<p align="center">
-&#x20; \<a href="[https://www.sayantanbera.com/](https://www.sayantanbera.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6366f1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-6366f1?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sayantan-025](https://github.com/sayantan-025)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:sayantanbera25\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" alt="Developer Banner" />
-\</p>
+<img src="https://komarev.com/ghpvc/?username=sayantan-025&color=FF8A3D&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 
-## 🚀 About Me
+<br/><br/>
 
-I'm **Sayantan Bera**, a passionate Full-Stack Developer who enjoys building modern, scalable, and user-friendly web applications.
+<img src="profile/cards/02-about.svg" width="100%" alt="About Sayantan Bera" />
 
-I specialize in developing responsive frontend experiences, robust backend APIs, and interactive interfaces with modern web technologies.
+<br/><br/>
 
-- 💻 Full-Stack Web Developer
-- 🎨 Building [**ZenBlocks**](https://zenblocks-three.vercel.app/) — A modern UI component library.
-- 🤖 Created **Career Lens AI** — An AI-powered career guidance platform.
-- ⚡ Interested in UI engineering, animations, performance, and scalable applications.
-- 🌱 Continuously exploring modern web technologies and AI-powered solutions.
-- 🌐 Portfolio: [sayantanbera.com](https://www.sayantanbera.com/)
+<img src="profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack — 36 Tools" />
 
-## 💼 Featured Projects
+<br/><br/>
 
-### 1. ZenBlocks — Modern UI Component Library
+<img src="profile/cards/04-stats.svg" width="49%" alt="GitHub Stats" />
+<img src="profile/cards/05-languages.svg" width="49%" alt="Most Used Languages" />
 
-A collection of 15+ reusable, interactive UI components featuring physics-based animations and modern design patterns.
+<br/><br/>
 
-- Reusable and customizable components.
-- shadcn/ui CLI-based installation.
-- Smooth animations powered by GSAP and Framer Motion.
-- Modern React and Next.js architecture.
-- Responsive components with theme support.
+<img src="profile/cards/06-streak.svg" width="100%" alt="Contribution Streak" />
 
-**Tech Stack:** Next.js · TypeScript · React · Tailwind CSS · GSAP · Framer Motion · Three.js · Radix UI
+<br/><br/>
 
-\<p>
-&#x20; \<a href="[https://zenblocks-three.vercel.app/](https://zenblocks-three.vercel.app/)">🌐 Live Demo\</a> ·
-&#x20; \<a href="[https://github.com/sayantan-025/zenblocks](https://github.com/sayantan-025/zenblocks)">💻 GitHub Repository\</a>
-\</p>
+<img src="profile/cards/07-tetris.svg" width="100%" alt="Contribution Tetris" />
 
-### 2. Career Lens AI — AI-Powered Career Platform
+<br/><br/>
 
-An AI-powered career guidance platform that helps job seekers analyze resumes, identify skill gaps, and prepare for targeted job opportunities.
+<img src="profile/cards/08-activity.svg" width="100%" alt="Contribution Activity — Last 60 Days" />
 
-- 📄 AI-powered resume analysis.
-- 🎯 Job description matching and skill gap detection.
-- 📊 Resume compatibility and readiness scoring.
-- ✍️ ATS-friendly resume improvements.
-- 💡 Personalized career recommendations.
-- 🎤 Role-specific interview preparation questions.
+<br/><br/>
 
-**Tech Stack:** React · Node.js · Express.js · MongoDB · Tailwind CSS · Puppeteer · Vite · Google Gemini API
+<img src="profile/cards/09-trophies.svg" width="100%" alt="Trophy Cabinet" />
 
-\<p>
-&#x20; \<a href="[https://carrer-lens-ai.onrender.com/](https://carrer-lens-ai.onrender.com/)">🌐 Live Demo\</a> ·
-&#x20; \<a href="[https://github.com/sayantan-025/carrer-lens-ai](https://github.com/sayantan-025/carrer-lens-ai)">💻 GitHub Repository\</a>
-\</p>
+<br/><br/>
 
-## 🛠️ Tech Stack & Tools
+<img src="profile/cards/10-achievements.svg" width="100%" alt="GitHub Achievements" />
 
-### Programming & Languages
+<br/><br/>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,cpp,php](https://skillicons.dev/icons?i=js,ts,python,java,cpp,php)" />
-\</p>
+<img src="profile/cards/11-cp.svg" width="100%" alt="Competitive Programming" />
 
-### Frontend Development
+<br/><br/>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite)" />
-\</p>
+<img src="profile/cards/12-projects.svg" width="100%" alt="Featured Projects" />
 
-### Backend Development
+<sub>[zenblocks](https://github.com/sayantan-025/zenblocks) · [carrer-lens-ai](https://github.com/sayantan-025/carrer-lens-ai) · [Rexa](https://github.com/sayantan-025/Rexa) · [converso](https://github.com/sayantan-025/converso)</sub>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+<br/><br/>
 
-### Database & Storage
+<p align="center">
+  <a href="mailto:sayantanbera25@gmail.com"><img src="profile/cards/13-btn-1.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/sayantanberadev/"><img src="profile/cards/13-btn-2.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://www.sayantanbera.com/"><img src="profile/cards/13-btn-3.svg" width="13.4%" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/sayantan_025/"><img src="profile/cards/13-btn-4.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/"><img src="profile/cards/13-btn-5.svg" width="13.4%" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/"><img src="profile/cards/13-btn-6.svg" width="13.4%" alt="GFG" /></a>
+  <a href="https://www.hackerrank.com/"><img src="profile/cards/13-btn-7.svg" width="13.4%" alt="HackerRank" /></a>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite)" />
-\</p>
+<br/>
 
-### Animation & UI Engineering
+<img src="profile/cards/14-footer.svg" width="100%" alt="Thanks for stopping by" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=threejs,figma](https://skillicons.dev/icons?i=threejs,figma)" />
-\</p>
-
-**Additional technologies:** GSAP, Framer Motion, Radix UI, Puppeteer, Mongoose.
-
-### Developer Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,webpack,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,webpack,docker)" /> \</p>
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sayantan-025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sayantan-025\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img width="49%" src="[https://streak-stats.demolab.com/?user=sayantan-025&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=sayantan-025\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
-\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayantan-025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sayantan-025\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
-## 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=sayantan-025&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sayantan-025\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" />
-\</p>
-
-## 🎓 Education
-
-**Bachelor of Science in Computer Science**
-
-Panskura Banamali College, Kolkata
-
-2018 – 2021
-
-CGPA: 7.8/10
-
-## 📜 Certification
-
-**Full Stack Web Development**
-
-Newton School · September 2026
-
-- Completed with distinction.
-- JavaScript, React, Node.js, Express.js, MongoDB, REST APIs, and Responsive Web Design.
-
-## 💡 What I Do
-
-- **Full-Stack Development:** Building end-to-end web applications.
-- **UI Engineering:** Developing reusable, accessible, and interactive interfaces.
-- **Performance Optimization:** Creating fast and efficient web experiences.
-- **API Development:** Designing reliable backend services and REST APIs.
-- **AI Integration:** Building intelligent applications using modern AI APIs.
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating on exciting projects, exploring new technologies, and connecting with fellow developers.
-
-\<p align="center">   \<a href="[https://www.sayantanbera.com/](https://www.sayantanbera.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sayantan-025](https://github.com/sayantan-025)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:sayantanbera25\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<i>"Building things for the web, one component at a time."\</i>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Have a great day!
-\</p>
+</div>
